@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="انضم الآن إلى جروب أكاديمية العاصمة – ملوك المعادلة في مصر. شروحات ومذكرات وامتحانات لمعادلة كلية تجارة للدبلوم التجاري والمعاهد الفنية.">
+  <title>أكاديمية العاصمة – ملوك المعادلة | معادلة كلية تجارة</title>
+  <style>
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      text-align: center;
+      background: #f7f7f7;
+      padding: 50px;
+      color: #222;
+    }
+    .card {
+      background: #fff;
+      max-width: 600px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+    h1 {
+      color: #1a73e8;
+      font-size: 28px;
+      margin-bottom: 20px;
+    }
+    p {
+      font-size: 18px;
+      margin-bottom: 25px;
+    }
+    a.button {
+      display: inline-block;
+      padding: 15px 30px;
+      background: #1a73e8;
+      color: #fff;
+      text-decoration: none;
+      font-size: 20px;
+      border-radius: 8px;
+      transition: 0.3s;
+    }
+    a.button:hover {
+      background: #1558b0;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎓 أكاديمية العاصمة – ملوك المعادلة</h1>
+    <p>انضم إلى أكبر جروب متخصص في <strong>معادلة كلية تجارة</strong> لطلاب <strong>الدبلوم التجاري</strong> و<strong>المعاهد الفنية</strong> في مصر.</p>
+    <p>📚 شروحات – مذكرات – امتحانات – دعم كامل من أفضل المدرسين.</p>
+    <a class="button" href="https://www.facebook.com/share/g/1FJiPTBMvh/" target="_blank">انضم الآن للجروب</a>
+  </div>
+</body>
+</html>
